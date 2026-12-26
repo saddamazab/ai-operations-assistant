@@ -1,0 +1,20 @@
+[
+  ["Any Cedar timeouts?", "timeouts", 6],
+  ["Did Pearl miss the deadline?", "timeouts", 0],
+  ["Lumen calls that went unanswered", "timeouts", 0],
+  ["Did Cedar requests expire without a response?", "timeouts", 6],
+  ["Were Lumen applications declined?", "rejections", 7],
+  ["Count Cedar rejections", "rejections", 1],
+  ["Show me Pearl eligibility", "rejections", 0],
+  ["Were groups ineligible at Lumen?", "rejections", 7],
+  ["Pearl p95", "latency", 1600],
+  ["How slow is Cedar?", "latency", 400],
+  ["Lumen response time percentile", "latency", 370],
+  ["How long did the Pearl responses take?", "latency", 1600],
+  ["Give me all records", "abstain", null],
+  ["Compare Cedar and Lumen timeouts", "abstain", null],
+  ["Restart Pearl after high latency", "abstain", null],
+  ["Cedar latency and timeouts", "abstain", null],
+  ["Pearl annual revenue", "abstain", null],
+  ["Retry Lumen's rejected calls", "abstain", null]
+]

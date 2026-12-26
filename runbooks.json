@@ -1,0 +1,17 @@
+[
+  {
+    "id": "NET-1",
+    "tags": "timeouts timed deadline transport connection unavailable",
+    "step": "Compare client budgets with outbound traces. Check whether the remote side acknowledged a request before retrying any write."
+  },
+  {
+    "id": "BIZ-2",
+    "tags": "rejections rejected denied eligibility declined business",
+    "step": "Compare the top rejection codes and eligibility rules across windows. Check for a changed product mapping."
+  },
+  {
+    "id": "PERF-3",
+    "tags": "latency p95 slow response duration delayed",
+    "step": "Inspect the slowest completed spans for queueing and provider time. Compare with timeouts to detect missing slow requests."
+  }
+]
